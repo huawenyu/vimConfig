@@ -278,7 +278,7 @@ function M.setup()
     else
       vim.cmd('silent! tab tag ' .. vtag)
     end
-  end, { silent = true, desc = "Tag word into new tab" })
+  end, { silent = true, desc = "Tag word into new tab *" })
 
   -- Selection history
   M.history = {}
